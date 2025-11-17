@@ -1,0 +1,12 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+#fortune{
+    margin-top: 20px;
+    padding: 10px;
+    text-align: center;
+}
